@@ -1,52 +1,55 @@
-### Hi there, I'm Sami! 👋
+### Hi, I'm Sami Ullah Durrani
 
-Welcome to my GitHub profile! I'm a **Senior Flutter Developer** with expertise in **mobile app development, front-end & back-end stacks**, and **software architecture**. Passionate about building high-performance apps, leading development teams, and optimizing user experiences.
-
----
-
-### 🚀 About Me
-- 🏗 **Currently Working On:** Social media apps, optimizing video playback, and high-performance mobile solutions.
-- 📚 **Learning:** Advanced UI/UX strategies & improving app performance.
-- 🎯 **Goals:** Create a life-changing mobile app product & write a unique book on success, intelligence, and life balance.
-- 💡 **Tech Interests:** Flutter, Laravel, Node.js, State Management (GetX), Video Processing, UI/UX Design.
-- 🔥 **Passionate About:** Building innovative solutions, writing, and knowledge sharing.
+Senior Flutter developer at [AntonX](https://github.com/AntonxHQ). I ship cross-platform mobile apps and the product infrastructure around them — APIs, preview environments, and tooling that keeps releases moving.
 
 ---
 
-### 🛠 Tech Stack & Tools
+### Now
 
-#### 🖥️ Languages & Frameworks
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
+- Building high-performance Flutter apps (social, video, and product surfaces)
+- Shipping tools like [Linkdrop](https://github.com/sami7568/linkdrop) (paste a link, save the video) and [Berth](https://github.com/sami7568/berth) (multi-tenant Docker preview environments)
+- Deepening UI/UX craft, video playback, and full-stack delivery with Next.js, Node, and Python
 
-#### 📦 Database & State Management
-![Hive](https://img.shields.io/badge/Hive-%23EEC500.svg?style=for-the-badge&logo=hive&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![GetX](https://img.shields.io/badge/GetX-%23FF5F00.svg?style=for-the-badge&logo=getx&logoColor=white)
+### Focus
 
-#### 🛠 Tools & Development
-![Xcode](https://img.shields.io/badge/Xcode-%231575F9.svg?style=for-the-badge&logo=Xcode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-%233DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+Flutter · Dart · Next.js · TypeScript · Node.js · Laravel · Python · Firebase · GetX · Docker
 
 ---
 
-### 📈 GitHub Stats
-![Sami's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sami7568&show_icons=true&theme=radical)
+### Featured work
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sami7568&layout=compact&theme=radical)
+| Project | What it does |
+| --- | --- |
+| [**linkdrop**](https://github.com/sami7568/linkdrop) | Paste a YouTube, TikTok, X, or file link and save it — FastAPI + yt-dlp |
+| [**berth**](https://github.com/sami7568/berth) | Connect a repo, open a PR, get a stable Docker preview URL |
+| [**plant_app**](https://github.com/sami7568/plant_app) | Flutter plant shop UI |
+| [**movies_mobile_app**](https://github.com/sami7568/movies_mobile_app) | Flutter movies app |
 
 ---
 
-### ✨ Let's Connect!
-🔗 [LinkedIn](https://www.linkedin.com/in/sami-ullah-durrani)  |  📧 [Email](mailto:samijan7568@gmail.com)  |  🐦 [Twitter](https://twitter.com/)
+### Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-⚡ _"Code is like humor. When you have to explain it, it's bad." - Cory House_
+### Stats
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sami7568&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sami7568&layout=compact&theme=transparent&hide_border=true&bg_color=00000000)
+
+---
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/sami-ullah-durrani) · [Email](mailto:samijan7568@gmail.com) · [GitHub](https://github.com/sami7568)
+
+_"Code is like humor. When you have to explain it, it's bad." — Cory House_
